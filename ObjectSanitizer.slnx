@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ObjectSanitizer/ObjectSanitizer.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/ObjectSanitizer.Tests.Unit/ObjectSanitizer.Tests.Unit.csproj" Id="af14a953-5bd1-472e-8040-7ec6d4a23b05" />
+  </Folder>
+</Solution>

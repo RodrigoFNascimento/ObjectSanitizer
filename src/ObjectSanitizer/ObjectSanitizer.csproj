@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <Authors>Rodrigo Nascimento</Authors>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Title>ObjectSanitizer</Title>
+    <Description>A lightweight .NET Standard 2.0 library for recursively sanitizing objects, collections, and dictionaries by removing or clearing sensitive fields before logging or serialization.</Description>
+    <PackageProjectUrl>https://github.com/RodrigoFNascimento/ObjectSanitizer</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/RodrigoFNascimento/ObjectSanitizer</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>
